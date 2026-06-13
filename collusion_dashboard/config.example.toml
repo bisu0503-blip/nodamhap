@@ -1,0 +1,23 @@
+[app]
+refresh_seconds = 300
+window_months = 18
+max_lag_months = 6
+
+[local_files]
+fao = "data/FAO_Data.csv"
+flour = "data/korea_data_flour.csv"
+sugar = "data/korea_data_sugar.csv"
+
+[remote]
+# CSV, Excel, or HTML table URL. Leave blank to use the local file fallback.
+fao_url = ""
+flour_url = ""
+sugar_url = ""
+
+[kosis]
+# Optional. KOSIS OpenAPI can be used instead of flour_url/sugar_url.
+# Fill these values from KOSIS OpenAPI parameter builder.
+api_key = ""
+base_url = "https://kosis.kr/openapi/Param/statisticsParameterData.do"
+flour_params = ""
+sugar_params = ""
